@@ -408,7 +408,7 @@ export default function App() {
               <PixelIcon rows={ICONS[l.icon]} />
             </a>
           ))}
-          <button onClick={() => resume.current.showModal()} aria-haspopup="dialog">Resume</button>
+          <button onClick={() => resume.current.showModal()} aria-haspopup="dialog">CV/Résumé</button>
         </nav>
       </header>
       <Resume ref={resume} />
@@ -555,7 +555,7 @@ function Resume({ ref }) {
     <dialog ref={ref} className="resume" aria-label="Resume" onClick={e => e.target === ref.current && close()}>
       <div className="resume-card">
         <div className="resume-bar">
-          <b>Resume</b>
+          <b>CV/Résumé</b>
           <a href={RESUME.pdf} download>Download PDF</a>
           <button onClick={close} aria-label="Close resume">✕</button>
         </div>
