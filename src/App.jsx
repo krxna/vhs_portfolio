@@ -1,6 +1,6 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import gsap from 'gsap'
-import { CAMPAIGN, INTRO, LINKS, LOOP, TAPES, ICONS } from './content'
+import { CAMPAIGN, INTRO, LINKS, LOOP, RESUME, TAPES, ICONS } from './content'
 import { matchTape } from './match'
 import { useVoice, WISPR } from './Recorder'
 import Room, { TOUCH } from './Room'
@@ -148,6 +148,7 @@ export default function App() {
   const sleeves = useRef([]), busy = useRef(false), holding = useRef(false), holdT = useRef()
   const loadedRef = useRef(null), live = useRef(), osdT = useRef()
   const wrap = useRef(), stage = useRef(), stackEl = useRef(), zoomed = useRef(false)
+  const resume = useRef()
   live.current = { power, sel, screen }
   const voice = useVoice(onVoice)
 
@@ -364,6 +365,7 @@ export default function App() {
 
   useEffect(() => {
     const on = down => e => {
+      if (resume.current?.open) return // the resume is up: its keys (Esc, Enter, arrows to scroll) are its own
       const tag = e.target.tagName, inRoom = loadedRef.current !== null && power && screen === 'room'
       // in a room, the tape / VCR button you clicked keeps focus: drop it so Enter talks instead of re-clicking it
       if (inRoom && tag === 'BUTTON') e.target.blur()
@@ -406,8 +408,10 @@ export default function App() {
               <PixelIcon rows={ICONS[l.icon]} />
             </a>
           ))}
+          <button onClick={() => resume.current.showModal()} aria-haspopup="dialog">Resume</button>
         </nav>
       </header>
+      <Resume ref={resume} />
       {voice.el}
       {loaded !== null && <button className="back" onClick={() => eject()}>← Back</button>}
       {loaded !== null && TOUCH && (
@@ -541,6 +545,25 @@ function Loop({ g }) {
       </svg>
       <div className="loop campaign" style={{ left: S[0], top: S[1] }}>{CAMPAIGN}</div>
     </>
+  )
+}
+
+// The resume, over the page. A native dialog: Esc, focus and the backdrop come with it.
+function Resume({ ref }) {
+  const close = () => ref.current.close()
+  return (
+    <dialog ref={ref} className="resume" aria-label="Resume" onClick={e => e.target === ref.current && close()}>
+      <div className="resume-card">
+        <div className="resume-bar">
+          <b>Resume</b>
+          <a href={RESUME.pdf} download>Download PDF</a>
+          <button onClick={close} aria-label="Close resume">✕</button>
+        </div>
+        <div className="resume-page" tabIndex={0}>
+          <img src={RESUME.page} loading="lazy" alt="Krishna Suryawanshi's one-page resume. Download the PDF for the full text." />
+        </div>
+      </div>
+    </dialog>
   )
 }
 

@@ -35,6 +35,9 @@ export const LINKS = [
   { icon: 'linkedin', label: 'LinkedIn', href: 'https://www.linkedin.com/in/krishna-gz/' },
 ]
 
+// the RESUME button beside them: `page` is the preview, an image of the PDF. Replace both files together
+export const RESUME = { pdf: '/assets/resume/Krishna_Suryawanshi_Resume.pdf', page: '/assets/resume/resume.webp' }
+
 // the sign on the page, and the word ribbon that loops from it to the UNSAID tape
 export const CAMPAIGN = 'The video I made for the\nWispr Flow India campaign\nidea submission'
 export const LOOP = 'WISPR FLOW INDIA CAMPAIGN  ·  PLAY THIS TAPE  ·  '
