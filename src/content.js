@@ -36,7 +36,7 @@ export const LINKS = [
 ]
 
 // the sign on the page, and the word ribbon that loops from it to the UNSAID tape
-export const CAMPAIGN = 'Wispr Flow India campaign'
+export const CAMPAIGN = 'The video I made for the\nWispr Flow India campaign\nidea submission'
 export const LOOP = 'WISPR FLOW INDIA CAMPAIGN  ·  PLAY THIS TAPE  ·  '
 
 export const TAPES = [
@@ -89,7 +89,7 @@ export const TAPES = [
   },
   {
     label: 'TELL ME WHY?',
-    keywords: ['tell me why', 'why wispr', 'about', 'about me', 'krishna', 'contact', 'evolve', 'evolution'],
+    keywords: ['tell me why', 'about', 'about me', 'krishna', 'contact', 'evolve', 'evolution'],
     room: 'studio',
     title: 'TELL ME WHY?',
     script: WHY, // Brendan evolving, form by form: src/script.js

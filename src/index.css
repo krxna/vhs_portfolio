@@ -72,7 +72,7 @@ body { display: grid; place-items: center; overflow: hidden; font-family: var(--
 /* word ribbon from the UNSAID tape to the VCR slot */
 .loop { left: 0; top: 0; z-index: 3; pointer-events: none; overflow: visible; }
 .loop path { fill: none; stroke: var(--em-teal); stroke-width: 20; stroke-linecap: round; }
-.campaign { transform: translate(-50%, 0); white-space: nowrap; padding: 8px 14px; font: 18px var(--em-font); color: var(--em-ink); text-shadow: 2px 2px 0 var(--em-shadow);
+.campaign { transform: translate(-50%, 0); white-space: pre; text-align: center; padding: 8px 14px; font: 18px var(--em-font); color: var(--em-ink); text-shadow: 2px 2px 0 var(--em-shadow);
   background: var(--em-paper); border: 4px solid var(--em-frame); border-radius: 8px; box-shadow: inset 0 0 0 3px var(--em-edge), 0 4px 0 rgba(0,0,0,.12); }
 .loop text { font-family: var(--em-font); font-size: 13px; fill: #fff; letter-spacing: 1px; }
 

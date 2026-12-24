@@ -56,8 +56,8 @@ function geo(mode) {
   const wide = mode === 'wide'
   const tvW = TV.w * TV.s, tvH = TV.h * TV.s, rackW = RACK.w * RACK.s, rackH = RACK.h * RACK.s
   // tall: the TV sits low enough for the campaign sign to fit between the intro and the TV
-  const W = wide ? 1200 : 640, H = wide ? 810 : 290 + tvH + 40 + rackH + 40
-  const tv = wide ? { x: 560, y: H - 40 - tvH } : { x: (W - tvW) / 2, y: 290 }
+  const W = wide ? 1200 : 640, H = wide ? 810 : 336 + tvH + 40 + rackH + 40
+  const tv = wide ? { x: 560, y: H - 40 - tvH } : { x: (W - tvW) / 2, y: 336 }
   const intro = wide ? { left: 40, top: 30, width: 490 } : { left: 40, top: 30, width: W - 80 }
   const rack = wide ? { x: 0, y: H - 40 - rackH } : { x: (W - rackW) / 2, y: tv.y + tvH + 40 }
   // each tape lies on its ledge: bottom edge on the ledge line, rotated to its slope
@@ -513,9 +513,9 @@ function Loop({ g }) {
   const t = g.tapes[0], E = [g.rack.x + g.rackW - 14, t.cy]
   // sign: wide sits in the gap between rack and TV; tall sits above the TV, where a phone sees it first,
   // and the ribbon leaves its right end, runs down the TV's right side and in to the first tape
-  const S = g.wide ? [(g.rack.x + g.rackW + g.tv.x) / 2, g.H - 70] : [g.W / 2, g.tv.y - 76]
+  const S = g.wide ? [(g.rack.x + g.rackW + g.tv.x) / 2, g.H - 116] : [g.W / 2, g.tv.y - 122]
   // a cursive loop drawn in (along, across) the S→E line, across pointing away from the rack; smoothed with Catmull-Rom
-  const dx = E[0] - S[0], dy = E[1] - S[1], r = g.W - 20, y = S[1] + 23
+  const dx = E[0] - S[0], dy = E[1] - S[1], r = g.W - 20, y = S[1] + 46
   const P = g.wide ? LOOP_PTS.map(([u, v]) => [S[0] + u * dx - v * dy, S[1] + u * dy + v * dx])
     : [[S[0] + 132, y], [r - 50, y + 4], [r, g.tv.y + 40], [r, g.tv.y + g.tvH], [r - 20, g.rack.y + 10], E]
   const q = i => P[Math.max(0, Math.min(P.length - 1, i))]

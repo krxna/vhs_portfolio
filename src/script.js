@@ -311,7 +311,7 @@ export const WHY = {
   beats: [
     { to: [7, 7], say: [
       [ME, "I've always been fascinated by what moves people."],
-      [ME, "I get a kick out of making people feel something. After seeing our campaign, they shouldn't be the same person they were a few seconds ago."],
+      [ME, "I get a kick out of making people feel something. After seeing something I made, they shouldn't be the same person they were a few seconds ago."],
       [SYS, "KRISHNA already knows CURIOSITY. Every room since taught him a new move."],
     ] },
     { to: [7, 7], evolve: { to: F(1), name: 'CONSULTANT', move: 'OWNERSHIP', item: 'tablet' } },
@@ -335,11 +335,11 @@ export const WHY = {
     ] },
     { to: [7, 7], evolve: { to: F(5), name: 'STORYTELLER', move: 'STORYTELLING', item: 'camera' } },
     { to: [7, 7], say: [
-      [ME, "Then I made my first ad, about a grandfather who never said what he felt. That's UNSAID."],
+      [ME, "Then I made my first ad, for my Wispr Flow India campaign idea. A grandfather who never said what he felt. That's UNSAID."],
       [ME, "I love being creative like this: seeing how a story moves people, and what they do after it."],
       [ME, "And I like getting my hands dirty with AI video, wherever it means the most."],
     ] },
-    { to: [7, 7], evolve: { to: F(6), name: 'GROWTH INTERN', item: 'phone' } }, // no move: the move list comes next
+    { to: [7, 7], evolve: { to: F(6), name: 'GROWTH MARKETER', item: 'phone' } }, // no move: the move list comes next
     { to: [7, 7], moves: [['OWNERSHIP', ['tablet'], 'CONSULTANT'], ['ANALYSIS', ['laptop', 'papers'], 'RESEARCHER'], ['WORD OF MOUTH', ['can'], 'GUERRILLA MARKETER'], ['STORYTELLING', ['camera'], 'STORYTELLER']], say: [
       [SYS, "KRISHNA wants to learn GROWTH."],
       [SYS, "But KRISHNA can't learn more than four moves. Delete a move to make room for GROWTH?"],
@@ -347,9 +347,9 @@ export const WHY = {
     ] },
     { to: [7, 7], say: [
       [ME, "Founders, doctors, professors, first-years. Working with all of them taught me what people want, what they respond to, and what pulls them in."],
-      [ME, "At Wispr Flow I want to design UGC campaigns, pick creators, see the results, and learn it end to end."],
+      [ME, "Next, I want to design UGC campaigns, pick creators, see the results, and learn it end to end."],
       [ME, "I want to craft in-person experiences and events, for a more intimate, wholehearted reach."],
-      [ME, "I'd love to join Wispr Flow as a growth intern."],
+      [ME, "If you're building something people should feel, I'd love to hear about it."],
     ] },
     { stats: true, hold: 30 },
   ],
@@ -360,9 +360,9 @@ export const WHY = {
       ['UGC campaigns', 'creators + results'],
       ['In-person events', 'intimate reach'],
       ['AI video', 'where it matters'],
-      ['Next form', 'Wispr Flow'],
+      ['Next form', 'growth'],
     ],
-    note: "I'd love to join Wispr Flow as a growth intern.",
+    note: "Building something people should feel? Say hi.",
     links: true, // the header's email / X / LinkedIn icons, with their addresses (LINKS in content.js)
   },
 }
