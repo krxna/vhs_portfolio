@@ -30,7 +30,7 @@ export const ICONS = {
 
 // pixel icons under the name
 export const LINKS = [
-  { icon: 'mail', label: 'Email', href: 'mailto:krishnasuresh.s23@iiits.in' },
+  { icon: 'mail', label: 'Email', href: 'mailto:krishnavk006@gmail.com' },
   { icon: 'x', label: 'X', href: 'https://x.com/krishna_gz' },
   { icon: 'linkedin', label: 'LinkedIn', href: 'https://www.linkedin.com/in/krishna-gz/' },
 ]
