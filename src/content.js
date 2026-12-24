@@ -10,13 +10,13 @@ export const INTRO = {
   name: 'Krishna Suryawanshi', // full-width header across the top
   // the three steps in the dialogue box: what to do on arrival
   steps: [
-    'Pick a tape off the rack. Start with UNSAID.',
+    'Pick a tape off the rack. Start with UNSUNA UNDEKHA.',
     'Upon inserting the tape, the tape plays on its own. If you want to take over, use arrow keys to walk, Enter to talk to people or interact with the environment, and Escape to eject.',
     '(Only Chromium-based browsers on macOS) You can also hold FLOW on the VCR and say a tape\'s name to load it.',
   ],
   // the same steps on a phone: no keys, and no FLOW (macOS only)
   touchSteps: [
-    'Pick a tape off the rack. Start with UNSAID.',
+    'Pick a tape off the rack. Start with UNSUNA UNDEKHA.',
     'Upon inserting the tape, the tape plays on its own. If you want to take over, use the D-pad under the TV to walk and A to talk to people or interact with the environment. Tap ← Back to eject.',
   ],
 }
@@ -38,14 +38,14 @@ export const LINKS = [
 // the RESUME button beside them: `page` is the preview, an image of the PDF. Replace both files together
 export const RESUME = { pdf: '/assets/resume/Krishna_Suryawanshi_Resume.pdf', page: '/assets/resume/resume.webp' }
 
-// the sign on the page, and the word ribbon that loops from it to the UNSAID tape
+// the sign on the page, and the word ribbon that loops from it to the UNSUNA UNDEKHA tape
 export const CAMPAIGN = 'The video I made for the\nWispr Flow India campaign\nidea submission'
 export const LOOP = 'WISPR FLOW INDIA CAMPAIGN  ·  PLAY THIS TAPE  ·  '
 
 export const TAPES = [
   {
-    label: 'UNSAID',
-    keywords: ['unsaid', 'un said', 'film', 'campaign', 'grandfather', 'grandpa'],
+    label: 'UNSUNA UNDEKHA',
+    keywords: ['unsuna undekha', 'unsuna', 'undekha', 'ansuna', 'andekha', 'un suna', 'un dekha', 'unsaid', 'un said', 'film', 'campaign', 'grandfather', 'grandpa'],
     video: 'unsaid/film.mp4', // no room: the tape is just the film (src/Film.jsx)
   },
   {
@@ -100,7 +100,7 @@ export const TAPES = [
       { key: 'a', sprite: 'machine', name: 'The plant', text: ['AB Associates, a manufacturing consulting firm. One-on-one with owners and founders, building solutions with their teams.', 'Learned: OWNERSHIP.'] },
       { key: 'b', sprite: 'desk', name: 'The lab', text: ['Research under respected cardiologists, working with them and their physician assistants.', 'Learned: ANALYSIS.'] },
       { key: 'c', sprite: 'shelf', name: 'The paper', text: ['A computer networking paper, published with my professor. Little guidance, a lot of determination.', 'Learned: ANALYSIS.'] },
-      { key: 'd', sprite: 'screen', name: 'The camera', text: ['UNSAID, my first ad. Stories, UGC and AI video, wherever it means the most.', 'Learned: STORYTELLING.'] },
+      { key: 'd', sprite: 'screen', name: 'The camera', text: ['UNSUNA UNDEKHA, my first ad. Stories, UGC and AI video, wherever it means the most.', 'Learned: STORYTELLING.'] },
       { key: 'e', sprite: 'crate', name: 'The Coke crate', text: ['PR lead and events teams in college clubs. The Game Jam whisper trick.', 'Learned: WORD OF MOUTH.'] },
     ],
   },

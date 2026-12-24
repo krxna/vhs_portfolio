@@ -480,7 +480,7 @@ export default function App() {
           ) : (
             <button key={id} className={`hit ${id === 'power' ? 'round' : ''}`} aria-label={label} style={box(TV.s, r)} onClick={tvAction[id]} />
           ))}
-          {/* a film tape (UNSAID): REW / FF skip 5 s, printed under the buttons like the labels above them */}
+          {/* a film tape (UNSUNA UNDEKHA): REW / FF skip 5 s, printed under the buttons like the labels above them */}
           {loaded !== null && TAPES[loaded].video && [['−5s', 288, 382], ['+5s', 512, 606]].map(([t, x0, x1]) => (
             <span key={t} className="btn-note" style={{ ...box(TV.s, [x0, 1024, x1, 1040]), fontSize: 13 * TV.s }}>{t}</span>
           ))}
@@ -488,7 +488,7 @@ export default function App() {
 
         <div ref={cas} className="cassette" style={{ width: CAS.w, height: CAS.h }}>
           <img src={A + 'vhs_cassette.webp'} alt="" />
-          <span className="marker cas-label">{casLabel}</span>
+          <span className="marker cas-label" style={casLabel.length > 13 ? { fontSize: 'calc(12.5px * var(--k))' } : null}>{casLabel}</span>
         </div>
 
         <div ref={stackEl} className="stack" style={{ left: g.rack.x, top: g.rack.y, width: g.rackW, height: g.rackH }}>
@@ -499,7 +499,7 @@ export default function App() {
             {/* the spine art is upright; it lies on its side here */}
             <div className="spine" style={{ width: SLEEVE.w, height: SLEEVE.h, left: (SLEEVE.h - SLEEVE.w) / 2, top: (SLEEVE.w - SLEEVE.h) / 2 }}>
               <img src={`${A}sleeve${i + 1}.webp`} alt="" />
-              <span className="marker sticker" style={t.label.length > 10 ? { fontSize: 'calc(10px * var(--k))' } : null}>{t.label}</span>
+              <span className="marker sticker" style={t.label.length > 10 ? { fontSize: `calc(${t.label.length > 13 ? 8.5 : 10}px * var(--k))` } : null}>{t.label}</span>
             </div>
           </button>
         ))}
@@ -511,7 +511,7 @@ export default function App() {
 
 const LOOP_PTS = [[0, 0], [0.15, 0.14], [0.38, 0.24], [0.6, 0.17], [0.62, 0.02], [0.5, -0.03], [0.42, 0.09], [0.54, 0.22], [0.8, 0.18], [1, 0]]
 
-// Wispr-style word ribbon: runs up from the campaign sign, curls once, and ends at the first tape (UNSAID).
+// Wispr-style word ribbon: runs up from the campaign sign, curls once, and ends at the first tape (UNSUNA UNDEKHA).
 function Loop({ g }) {
   const tp = useRef(), [n, setN] = useState(2)
   const t = g.tapes[0], E = [g.rack.x + g.rackW - 14, t.cy]

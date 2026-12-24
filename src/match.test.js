@@ -6,7 +6,9 @@ import { TAPES } from './content.js'
 const pick = t => TAPES[matchTape(t, TAPES)]?.label
 
 test('matchTape', () => {
-  assert.equal(pick('Show me Unsaid.'), 'UNSAID')
+  assert.equal(pick('Show me Unsaid.'), 'UNSUNA UNDEKHA')
+  assert.equal(pick('Play Unsuna Undekha.'), 'UNSUNA UNDEKHA')
+  assert.equal(pick('ansuna andekha'), 'UNSUNA UNDEKHA')
   assert.equal(pick('play psst'), 'PSST')
   assert.equal(pick('tell me about the game jam'), 'PSST')
   assert.equal(pick('show me leanstack'), 'SAVED')

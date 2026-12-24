@@ -71,7 +71,7 @@ body { display: grid; place-items: center; overflow: hidden; font-family: var(--
 .intro .more { position: absolute; right: 16px; bottom: 12px; width: 0; height: 0; border: 7px solid transparent; border-top-color: var(--em-red); border-bottom: 0; animation: bob .8s steps(2) infinite; }
 @keyframes bob { 50% { transform: translateY(3px); } }
 
-/* word ribbon from the UNSAID tape to the VCR slot */
+/* word ribbon from the UNSUNA UNDEKHA tape to the VCR slot */
 .loop { left: 0; top: 0; z-index: 3; pointer-events: none; overflow: visible; }
 .loop path { fill: none; stroke: var(--em-teal); stroke-width: 20; stroke-linecap: round; }
 .campaign { transform: translate(-50%, 0); white-space: pre; text-align: center; padding: 8px 14px; font: 18px var(--em-font); color: var(--em-ink); text-shadow: 2px 2px 0 var(--em-shadow);

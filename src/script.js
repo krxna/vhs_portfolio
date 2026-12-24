@@ -335,7 +335,7 @@ export const WHY = {
     ] },
     { to: [7, 7], evolve: { to: F(5), name: 'STORYTELLER', move: 'STORYTELLING', item: 'camera' } },
     { to: [7, 7], say: [
-      [ME, "Then I made my first ad, for my Wispr Flow India campaign idea. A grandfather who never said what he felt. That's UNSAID."],
+      [ME, "Then I made my first ad, for my Wispr Flow India campaign idea. A grandfather who never said what he felt. That's UNSUNA UNDEKHA."],
       [ME, "I love being creative like this: seeing how a story moves people, and what they do after it."],
       [ME, "And I like getting my hands dirty with AI video, wherever it means the most."],
     ] },

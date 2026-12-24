@@ -1,7 +1,7 @@
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react'
 import { volume } from './audio'
 
-// A tape that is only a film (UNSAID): it plays on the CRT, and the VCR buttons drive it like a real VCR.
+// A tape that is only a film (UNSUNA UNDEKHA): it plays on the CRT, and the VCR buttons drive it like a real VCR.
 // Same handle as Room, so App needs no special cases: PLAY plays, STOP pauses, REW / FF skip 5 s.
 export default forwardRef(function Film({ src, paused }, ref) {
   const v = useRef()
